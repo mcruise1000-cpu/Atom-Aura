@@ -1,0 +1,461 @@
+{
+  "company": {
+    "name": "Atom Aura LLC",
+    "owner": "Azin Arambula",
+    "website": "Atom-Aura.com",
+    "address": "18850 N 56th St, Phoenix, AZ 85050",
+    "email": "support@atom-aura.com",
+    "phone": "(888) 884-6265",
+    "business": "Management/Consulting"
+  },
+  "tagline": "The Revolutionary Advantage Your Business Demands",
+  "philosophy": "In the arena of modern business, success is not earned through hope—it is engineered through strategy. At Atom Aura LLC, we don't just consult; we construct empires. We don't just advise; we architect dominance. We are the silent force behind the ambitious, the strategic weapon of the visionary, and the unfair advantage of those who refuse to accept mediocrity.",
+  "mission": "Our packages are not mere collections of services—they are meticulously engineered pathways to unparalleled success, designed to be so overwhelmingly powerful that passing them up would be strategic self-sabotage.",
+  "stats": {
+    "businessesElevated": 500,
+    "fundingSecured": 50000000,
+    "satisfactionRate": 98,
+    "averageScoreIncrease": 180,
+    "averageFundingAmount": 85000,
+    "timeToResults": 30
+  },
+  "packages": [
+    {
+      "id": "professional",
+      "name": "The Professional",
+      "subtitle": "Credit Architect & Foundation Builder",
+      "price": 4000,
+      "tagline": "For the astute entrepreneur who understands that a powerful credit profile is the cornerstone of financial empire.",
+      "transformationPromise": "Imagine commanding a pristine 740+ FICO score backed by 8+ years of immaculate credit history, positioning you for high-limit credit cards, premium auto loans, and business funding opportunities that were previously impossible.",
+      "fundingPotential": 30000,
+      "scoreTarget": "740+",
+      "creditHistory": "8+ years",
+      "timeframe": "24-48 hours",
+      "categories": {
+        "creditArchitecture": {
+          "title": "Credit Architecture",
+          "icon": "shield",
+          "features": [
+            {
+              "title": "The Phoenix File Foundation",
+              "items": [
+                "Legal New FICO© Credit File delivered within 24 hours (except Sundays)",
+                "740+ FICO Score Potential with established 8+ years of credit history",
+                "Attorney-In-Fact Verification ensuring absolute integrity and legal compliance",
+                "100+ Verified Public Records Submissions with complete Excel spreadsheet access"
+              ]
+            },
+            {
+              "title": "The Tradeline Arsenal",
+              "items": [
+                "2 Authorized User Tradelines with $50,000-$75,000 in open credit reporting",
+                "23+ Primary Tradeline Recommendations with easy approval pathways",
+                "Live Phone Support 7 days a week for application guidance",
+                "30-60 Day AU Duration optimized for maximum score impact"
+              ]
+            }
+          ]
+        },
+        "fundingSystems": {
+          "title": "Funding Systems",
+          "icon": "trending-up",
+          "features": [
+            {
+              "title": "The Velocity Funding Foundation",
+              "items": [
+                "Introduction to Velocity Funding Concepts laying groundwork for $30,000+ funding potential",
+                "Business Credit PG Strategies leveraging new credit profile",
+                "Funding Pathway Planning for systematic growth and expansion"
+              ]
+            }
+          ]
+        },
+        "educationalResources": {
+          "title": "Educational Resources",
+          "icon": "book",
+          "features": [
+            {
+              "title": "Complete Support System",
+              "items": [
+                "CPN Best Practices Guide (updated) for maximum effectiveness",
+                "High-Limit Credit Card Playbook for premium approval strategies",
+                "Optional IRS Registration for enhanced legitimacy",
+                "FREE 800+ FICO Score Guide provided when first scores post"
+              ]
+            }
+          ]
+        },
+        "supportGuarantees": {
+          "title": "Support & Guarantees",
+          "icon": "headphones",
+          "features": [
+            {
+              "title": "Professional Support",
+              "items": [
+                "Live Phone Support 7 days a week",
+                "24-hour delivery guarantee (except Sundays)",
+                "Complete Excel spreadsheet access to all records",
+                "Attorney-In-Fact verification included"
+              ]
+            }
+          ]
+        }
+      },
+      "purposePower": "Perfect for: High-limit credit cards, auto loans, funding applications, bank accounts, business credit personal guarantees, apartment/house rentals with minimal deposits.",
+      "deliveryTimeline": [
+        { "step": 1, "title": "File Creation", "duration": "24 hours", "description": "Legal new FICO credit file delivered" },
+        { "step": 2, "title": "Public Records", "duration": "3-5 days", "description": "100+ verified submissions processed" },
+        { "step": 3, "title": "Tradelines Added", "duration": "30-60 days", "description": "AU tradelines reporting to bureaus" },
+        { "step": 4, "title": "Score Optimization", "duration": "60-90 days", "description": "740+ FICO achievement" }
+      ]
+    },
+    {
+      "id": "premium-pro",
+      "name": "The Premium Pro",
+      "subtitle": "The Apex Predator Package",
+      "price": 5000,
+      "tagline": "For the visionary entrepreneur who plays to dominate, not just compete.",
+      "transformationPromise": "Transform into a financial force with a 760+ FICO score backed by 15-30 years of established credit history and $100,000-$150,000 in open credit reporting—positioning you as an elite borrower commanding the best rates and highest approvals.",
+      "fundingPotential": 100000,
+      "scoreTarget": "760+",
+      "creditHistory": "15-30 years",
+      "timeframe": "24-48 hours",
+      "includes": "Everything in The Professional, plus:",
+      "categories": {
+        "creditArchitecture": {
+          "title": "Enhanced Credit Architecture",
+          "icon": "crown",
+          "features": [
+            {
+              "title": "The Titanium Foundation",
+              "items": [
+                "Legal New FICO© Credit File delivered within 24 hours",
+                "760+ FICO Score Guarantee with extensive credit history",
+                "15-30 Years of Credit History for maximum credibility",
+                "150+ Verified Public Records Submissions with comprehensive documentation"
+              ]
+            },
+            {
+              "title": "The Elite Tradeline Portfolio",
+              "items": [
+                "4 Authorized User Tradelines with $100,000-$150,000 in open credit reporting",
+                "Primary Tradeline Mastery with curated high-approval list",
+                "Business Credit PG+ Advantage for triple borrowing power",
+                "Advanced Credit Mix Optimization for maximum score impact"
+              ]
+            }
+          ]
+        },
+        "educationalResources": {
+          "title": "The Wealth Building Library",
+          "icon": "library",
+          "features": [
+            {
+              "title": "Exclusive Guides Collection",
+              "items": [
+                "THE SECRET TO WEALTH Volume #1 - Establish Your Business Advanced Methods (68 pages)",
+                "THE SECRET TO WEALTH Volume #2 - Advanced Business Credit Step-By-Step (92 pages)",
+                "9 Steps to Getting up to 100K in Funding in 90 Days exclusive guide",
+                "1000 LENDERS LIST + Government Grants List for unlimited opportunities"
+              ]
+            }
+          ]
+        },
+        "fundingSystems": {
+          "title": "Advanced Funding Systems",
+          "icon": "banknote",
+          "features": [
+            {
+              "title": "Advanced Velocity Funding Integration",
+              "items": [
+                "Enhanced Funding Strategies for accessing $30,000+ in business credit",
+                "Business Formation Preparation for maximum funding potential",
+                "Multiple Entity Strategy Planning for advanced wealth building"
+              ]
+            }
+          ]
+        },
+        "supportGuarantees": {
+          "title": "Premium Support & Guarantees",
+          "icon": "award",
+          "features": [
+            {
+              "title": "Elite Support Package",
+              "items": [
+                "760+ FICO Score Guarantee",
+                "Live Phone Support 7 days a week",
+                "Comprehensive documentation and tracking",
+                "Advanced credit optimization strategies"
+              ]
+            }
+          ]
+        }
+      },
+      "purposePower": "Perfect for: High-limit credit cards, auto loans, significant funding applications, business formation, real estate investments, premium financial products.",
+      "deliveryTimeline": [
+        { "step": 1, "title": "Enhanced File Creation", "duration": "24 hours", "description": "Premium FICO credit file with extended history" },
+        { "step": 2, "title": "Advanced Records", "duration": "3-5 days", "description": "150+ verified submissions processed" },
+        { "step": 3, "title": "Elite Tradelines", "duration": "30-60 days", "description": "4 AU tradelines with $100K-$150K reporting" },
+        { "step": 4, "title": "Score Mastery", "duration": "60-90 days", "description": "760+ FICO achievement guaranteed" }
+      ]
+    },
+    {
+      "id": "business-buildout",
+      "name": "The Business Build-Out",
+      "subtitle": "The Empire Genesis Package",
+      "price": 5000,
+      "tagline": "For the visionary founder who demands a complete, turnkey business empire.",
+      "transformationPromise": "We construct your complete business empire from foundation to digital dominance—handling all 45+ essential build-out tasks while positioning you for up to $120,000 in projected income loans and establishing multiple funding streams.",
+      "fundingPotential": 120000,
+      "scoreTarget": "760+",
+      "creditHistory": "15-30 years",
+      "timeframe": "5-7 business days",
+      "includes": "Everything in The Premium Pro, plus:",
+      "categories": {
+        "businessFormation": {
+          "title": "Business Formation Mastery",
+          "icon": "building",
+          "features": [
+            {
+              "title": "Complete Turnkey Formation",
+              "items": [
+                "Expedited LLC or Corporation Filing with immediate processing",
+                "Registered Agent Services for professional presence",
+                "All Required Legal Documents (Operating Agreements, Bylaws, Articles, etc.)",
+                "EIN Document for banking and tax purposes",
+                "Commercial Address on Filings for credibility and privacy",
+                "Business Mail Forwarding service",
+                "Annual Worry-Free Compliance management"
+              ]
+            }
+          ]
+        },
+        "fundingSystems": {
+          "title": "Financial Fortress & Funding Engine",
+          "icon": "vault",
+          "features": [
+            {
+              "title": "Financial Infrastructure",
+              "items": [
+                "Proper DUNS Registration and SBSS Connect",
+                "Business Bank Accounts with curated approval list",
+                "Five Tier 1 Trade Accounts established",
+                "Five Tier 2 Trade Accounts secured",
+                "Secondary Personal Guarantor Option with 750+ credit score and $150,000 open credit",
+                "Hybrid Credit Privacy File as PG to protect personal SSN"
+              ]
+            },
+            {
+              "title": "Advanced Funding Systems",
+              "items": [
+                "Business Lines of Credit with up to 50% balance transfers to bank account",
+                "0% Interest Cash Loans for 12-18 months",
+                "Projected Income Loans up to $120,000 for new businesses",
+                "2-3x Higher Credit Approvals than personal credit typically offers",
+                "No Personal Guarantee Options available",
+                "Up to $10,000 Funding as soon as 5 weeks from start (restrictions apply)"
+              ]
+            }
+          ]
+        },
+        "digitalPresence": {
+          "title": "Digital Empire Construction",
+          "icon": "globe",
+          "features": [
+            {
+              "title": "Complete Digital Dominance",
+              "items": [
+                "Custom 12-Page Website with design, maintenance, and page tuning assistance",
+                "4,500 Premium Backlinks (900 Tier 1, 3,600 Tier 2) for SEO dominance",
+                "1,500-Word Press Release distributed to 420+ premium news outlets (CBS, FOX, etc.)",
+                "500+ Public Records Business Listings with geo-tagged images",
+                "6 Business Social Media Accounts with professional setup",
+                "Professional Logo Design with 3 revisions",
+                "Advanced SEO Strategy with 245-point optimization checklist"
+              ]
+            }
+          ]
+        },
+        "educationalResources": {
+          "title": "Educational Arsenal",
+          "icon": "graduation-cap",
+          "features": [
+            {
+              "title": "Complete Learning Library",
+              "items": [
+                "Complete Secret to Wealth Library (Volumes 1 & 2)",
+                "9 Steps to 100K Funding in 90 Days exclusive guide",
+                "1000 LENDERS LIST + Government Grants comprehensive database",
+                "Step-by-Step Business Grants Guide with personalized letters",
+                "Auto Loan in Business Name Method",
+                "Equipment Financing Lists",
+                "Business Credit Cards Lists (PG and No PG options)"
+              ]
+            }
+          ]
+        },
+        "supportGuarantees": {
+          "title": "Complete Coverage & Support",
+          "icon": "umbrella",
+          "features": [
+            {
+              "title": "All Startup Costs Covered",
+              "items": [
+                "All filing fees paid",
+                "Domain name included",
+                "Hosting covered",
+                "Business address provided",
+                "800 number included",
+                "Regulatory compliance costs covered"
+              ]
+            }
+          ]
+        }
+      },
+      "purposePower": "Complete turnkey solution for: New business formation, comprehensive funding access, digital marketing dominance, regulatory compliance, ongoing business growth.",
+      "deliveryTimeline": [
+        { "step": 1, "title": "Business Formation", "duration": "5-7 days", "description": "Complete legal entity creation" },
+        { "step": 2, "title": "Financial Setup", "duration": "2-3 weeks", "description": "Banking, DUNS, trade accounts established" },
+        { "step": 3, "title": "Digital Construction", "duration": "30 days", "description": "Website, SEO, press release live" },
+        { "step": 4, "title": "Funding Access", "duration": "5-12 weeks", "description": "Up to $120K funding potential activated" }
+      ]
+    },
+    {
+      "id": "rental-legacy",
+      "name": "The Rental Legacy",
+      "subtitle": "The Hidden Asset Monetizer",
+      "price": 3000,
+      "tagline": "For the strategic property professional who recognizes rental history as an untapped goldmine.",
+      "transformationPromise": "Transform your 5-8 years of positive rental history into a permanent 720+ FICO score boost—unlocking a hidden financial asset that stays on your credit forever.",
+      "fundingPotential": 50000,
+      "scoreTarget": "720+",
+      "creditHistory": "5-8 years",
+      "timeframe": "24 hours",
+      "categories": {
+        "creditArchitecture": {
+          "title": "Rental Alchemy Process",
+          "icon": "home",
+          "features": [
+            {
+              "title": "Revolutionary Credit Enhancement",
+              "items": [
+                "5-8 Years of Positive Rental History permanently added to credit file",
+                "720+ FICO Score Potential with significant credit boost",
+                "Primary Tradeline Status (strongest form of credit reporting)",
+                "Permanent Solution that stays on credit forever",
+                "24-Hour Processing (except Sundays)"
+              ]
+            }
+          ]
+        },
+        "supportGuarantees": {
+          "title": "Complete Validation System",
+          "icon": "check-circle",
+          "features": [
+            {
+              "title": "Comprehensive Validation",
+              "items": [
+                "100+ Verified Public Records with comprehensive documentation",
+                "Excel Spreadsheet Access to all records and accounts",
+                "Credit Profile Validation for instant higher approvals",
+                "Live Phone Support 7 days a week",
+                "Money Back Guarantee if tradeline doesn't post to 2 credit bureaus"
+              ]
+            }
+          ]
+        },
+        "fundingSystems": {
+          "title": "Wealth Multiplication Integration",
+          "icon": "trending-up",
+          "features": [
+            {
+              "title": "Strategic Asset Positioning",
+              "items": [
+                "Perfect Foundation for Velocity Funding Method implementation",
+                "Enhanced Business Credit Applications using strengthened personal profile",
+                "Real Estate Investment Preparation with improved approval rates",
+                "Strategic Asset Positioning for wealth building acceleration"
+              ]
+            }
+          ]
+        }
+      },
+      "purposePower": "Perfect for: Instant credit score elevation, rental property investments, business credit enhancement, loan qualification improvement, financial profile validation.",
+      "successEvidence": "Documented results showing clients achieving 740+, 750+, and higher scores after implementation.",
+      "deliveryTimeline": [
+        { "step": 1, "title": "History Analysis", "duration": "24 hours", "description": "Rental history verification and processing" },
+        { "step": 2, "title": "Tradeline Creation", "duration": "3-5 days", "description": "Permanent tradeline establishment" },
+        { "step": 3, "title": "Credit Reporting", "duration": "30-45 days", "description": "Tradeline appears on credit reports" },
+        { "step": 4, "title": "Score Elevation", "duration": "60-90 days", "description": "720+ FICO score achievement" }
+      ]
+    }
+  ],
+  "velocityFunding": {
+    "title": "The Velocity Funding Integration",
+    "subtitle": "The Perpetual Money Machine",
+    "description": "Seamlessly integrated across all packages to multiply your funding potential",
+    "revolutionaryConcept": "Transform everyday business transactions into financial assets through legitimate business relationships, creating $5,000+ monthly transaction volume per relationship and positioning for $15,000-$150,000 in funding potential.",
+    "systemArchitecture": [
+      "2-5 Business Entity Strategy depending on package level",
+      "$1,000 Every 6 Days Cycling between business pairs",
+      "90+ Day Transaction History for credible funding applications",
+      "Legitimate Business Relationships with full documentation",
+      "Monthly Transaction Volume of $5,000+ per relationship"
+    ],
+    "fundingTimeline": [
+      { "period": "Month 1-3", "target": "$5K-$15K", "phase": "Foundation building" },
+      { "period": "Month 4-6", "target": "$20K-$30K+", "phase": "Amplification and application" },
+      { "period": "Month 5", "target": "$15K", "phase": "Funding secured" },
+      { "period": "Month 6", "target": "$45K", "phase": "Funding secured" }
+    ],
+    "scalingOptions": [
+      { "name": "The Duo", "businesses": 2, "potential": "$15,000-$30,000" },
+      { "name": "The Trio", "businesses": 3, "potential": "$45,000-$90,000" },
+      { "name": "The Quartet", "businesses": 4, "potential": "$60,000-$120,000" },
+      { "name": "The Quintet", "businesses": 5, "potential": "$75,000-$150,000" }
+    ]
+  },
+  "bundles": [
+    {
+      "id": "foundation-accelerator",
+      "name": "The Foundation Accelerator",
+      "packages": ["professional", "rental-legacy"],
+      "originalPrice": 7000,
+      "bundlePrice": 6700,
+      "savings": 300,
+      "description": "Perfect for: Immediate credit elevation with strong business foundation"
+    },
+    {
+      "id": "empire-builder",
+      "name": "The Empire Builder", 
+      "packages": ["premium-pro", "business-buildout"],
+      "originalPrice": 10000,
+      "bundlePrice": 9500,
+      "savings": 500,
+      "description": "Perfect for: Complete business dominance with maximum funding potential"
+    },
+    {
+      "id": "wealth-dynasty",
+      "name": "The Wealth Dynasty",
+      "packages": ["professional", "premium-pro", "business-buildout", "rental-legacy"],
+      "originalPrice": 17000,
+      "bundlePrice": 16000,
+      "savings": 1000,
+      "description": "Perfect for: Ultimate financial empire construction with every available advantage"
+    }
+  ],
+  "guarantees": [
+    "Credit File Delivery: 24 hours or money back",
+    "Tradeline Posting: Guaranteed to 2+ credit bureaus", 
+    "Business Formation: Complete legal compliance",
+    "Service Delivery: All promised features delivered",
+    "Support Access: 7 days a week live support"
+  ],
+  "performanceMetrics": {
+    "creditImprovements": "740+ to 760+ depending on package",
+    "fundingAccess": "$15,000 to $150,000+ potential",
+    "timelineResults": "24 hours to 6 months depending on service",
+    "businessFormation": "Complete in 5-7 business days",
+    "digitalPresence": "Live within 30 days"
+  }
+}

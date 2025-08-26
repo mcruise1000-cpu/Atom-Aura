@@ -1,0 +1,96 @@
+{
+  "company": {
+    "name": "Atom Aura LLC",
+    "owner": "Azin Arambula",
+    "website": "Atom-Aura.com",
+    "address": "18850 N 56th St, Phoenix, AZ 85050",
+    "email": "support@atom-aura.com",
+    "phone": "(888) 884-6265",
+    "business": "Management/Consulting"
+  },
+  "tagline": "Strategic partners to established business owners, offering a bespoke, high-touch experience that refines and elevates your enterprise.",
+  "philosophy": "Our philosophy is one of minimalist luxury, where every service is a meticulously crafted component of a larger, wealth-generating strategy. We focus on what matters: building a powerful, profitable, and protected business legacy.",
+  "packages": [
+    {
+      "id": "professional",
+      "name": "The Professional",
+      "price": 4000,
+      "subtitle": "Strategic Foundation for the Discerning Entrepreneur",
+      "description": "This package is designed for the established business owner who seeks to fortify their existing structure and unlock new avenues of growth. We focus on the essential pillars of a resilient and scalable business, ensuring your enterprise is not just running, but running optimally.",
+      "services": [
+        {
+          "title": "Corporate Status & Compliance",
+          "description": "We conduct a comprehensive review and enhancement of your corporate status, ensuring pristine compliance and a fortified legal foundation."
+        },
+        {
+          "title": "Business Credit & Financial Optimization",
+          "description": "Our experts analyze and optimize your business credit profile, positioning you for favorable financing and investment opportunities."
+        },
+        {
+          "title": "Digital Presence & Brand Authority",
+          "description": "We refine your online presence, ensuring it reflects the premium quality of your brand and resonates with your target clientele."
+        }
+      ]
+    },
+    {
+      "id": "premium-pro",
+      "name": "The Premium Pro",
+      "price": 5000,
+      "subtitle": "Accelerated Growth for the Ambitious Leader",
+      "description": "For the entrepreneur ready to scale, the Premium Pro package offers a comprehensive suite of services designed to accelerate growth and maximize market impact. We go beyond the foundational, implementing advanced strategies to expand your reach and revenue.",
+      "includes": "Everything in The Professional, plus:",
+      "services": [
+        {
+          "title": "Advanced Corporate Structuring",
+          "description": "We implement sophisticated strategies for asset protection and tax efficiency, tailored to your specific industry and goals."
+        },
+        {
+          "title": "Aggressive Business Credit & Funding Accelerator",
+          "description": "Our team actively works to secure significant lines of credit and funding, fueling your expansion and innovation."
+        },
+        {
+          "title": "Elite Digital Marketing & Lead Generation",
+          "description": "We deploy a multi-channel marketing strategy, driving high-quality leads and establishing you as a dominant force in your market."
+        }
+      ]
+    },
+    {
+      "id": "business-buildout",
+      "name": "The Business Build-Out",
+      "price": 5000,
+      "subtitle": "Total Enterprise Solution for the Visionary Founder",
+      "description": "Our most comprehensive package, the Business Build-Out is a complete turnkey solution for the visionary founder who demands nothing less than a fully optimized, wealth-generating enterprise. We handle every facet of your business's strategic development, leaving you free to focus on what you do best: leading.",
+      "includes": "Everything in The Premium Pro, plus:",
+      "services": [
+        {
+          "title": "Multi-Entity Corporate Architecture",
+          "description": "We design and implement a multi-entity corporate structure, providing unparalleled asset protection and strategic flexibility."
+        },
+        {
+          "title": "Velocity Funding & Investment Strategy",
+          "description": "Our team develops and executes a bespoke funding and investment strategy, designed to maximize your return on investment and build lasting wealth."
+        },
+        {
+          "title": "Full-Scale Digital Dominance",
+          "description": "We orchestrate a complete digital marketing and branding campaign, ensuring your business captures and commands the attention of your ideal clientele."
+        }
+      ]
+    }
+  ],
+  "supplementaryServices": [
+    {
+      "id": "rental-primary",
+      "name": "Rental Primary",
+      "subtitle": "Asset Protection & Privacy for the Modern Landlord",
+      "description": "For our clients in real estate, we offer a specialized service to enhance asset protection and maintain privacy. The Rental Primary service establishes a legal shield for your rental properties, separating them from your personal assets and providing an additional layer of security and peace of mind.",
+      "bundleDiscount": 20
+    },
+    {
+      "id": "business-trade-lines",
+      "name": "Business Trade Lines",
+      "subtitle": "Cultivating a Robust Financial Profile",
+      "description": "To further enhance your business's financial standing, we offer the strategic establishment of business trade lines. This service is designed to build a strong, positive credit history for your enterprise, unlocking access to higher credit limits, better lending terms, and a more resilient financial future.",
+      "bundleDiscount": 25
+    }
+  ]
+}

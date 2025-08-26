@@ -1,0 +1,225 @@
+{
+  "company": {
+    "name": "Atom Aura LLC",
+    "owner": "Azin Arambula",
+    "website": "Atom-Aura.com",
+    "address": "18850 N 56th St, Phoenix, AZ 85050",
+    "email": "support@atom-aura.com",
+    "phone": "(888) 884-6265",
+    "business": "Management/Consulting"
+  },
+  "tagline": "The Unfair Advantage Your Business Deserves",
+  "philosophy": "In the theater of modern business, success is not a matter of chance, but of design. At Atom Aura LLC, we are the architects of that design. We don't just advise; we build. We don't just consult; we construct. We are the silent partners to the ambitious, the force multiplier to the visionary, and the strategic weapon to the executive who refuses to lose.",
+  "mission": "This is not business as usual. This is business as it should be.",
+  "stats": {
+    "businessesElevated": 500,
+    "fundingSecured": 50000000,
+    "satisfactionRate": 98,
+    "averageScoreIncrease": 180,
+    "averageFundingAmount": 85000,
+    "timeToResults": 30
+  },
+  "packages": [
+    {
+      "id": "professional",
+      "name": "The Professional",
+      "subtitle": "Architect of Ascent",
+      "price": 4000,
+      "tagline": "For the astute entrepreneur who understands that a powerful credit profile is the bedrock of a financial fortress.",
+      "description": "The Professional is not just a package; it is an identity. It is the key to unlocking a world of financial opportunities, of commanding respect in any transaction, and of building a business that is not just successful, but invincible.",
+      "transformation": "From Overlooked to Unforgettable",
+      "fundingPotential": 30000,
+      "scoreIncrease": "120-180 points",
+      "timeframe": "24-48 hours",
+      "features": [
+        {
+          "title": "The Phoenix File",
+          "description": "We forge for you a new, pristine credit identity, unburdened by the past and engineered for the future. This is not a mere clean-up; it is a rebirth. Your new file is scanned, cleared, and verified by an Attorney-In-Fact, ensuring its absolute integrity.",
+          "icon": "phoenix",
+          "impact": "New Financial Identity"
+        },
+        {
+          "title": "The Fortress of Public Record",
+          "description": "We construct a formidable public profile for your new identity, with over 100 submissions to verified public records. This creates a powerful and undeniable presence that commands attention and respect.",
+          "icon": "fortress",
+          "impact": "100+ Public Records"
+        },
+        {
+          "title": "The Alchemist's Tradelines",
+          "description": "We empower you with the tools and guidance to add powerful tradelines to your new file. You will receive a curated list of over 23 recommended primary tradeline accounts, along with the strategies to secure them.",
+          "icon": "tradelines",
+          "impact": "23+ Primary Tradelines"
+        },
+        {
+          "title": "The Velocity Funding Primer",
+          "description": "We introduce you to the fundamental concepts of velocity funding, laying the groundwork for you to access up to $30,000 in funding. This is not just about getting a loan; it's about creating a perpetual motion machine of financial growth.",
+          "icon": "velocity",
+          "impact": "Up to $30K Funding"
+        }
+      ],
+      "deliverables": [
+        "Legal New FICO© Credit File (24 hours)",
+        "Live Phone Support (7 days/week)",
+        "CPN Best Practices Bible",
+        "Public Records Dossier (Excel)",
+        "Primary Tradeline Black Book",
+        "Optional IRS Registration"
+      ]
+    },
+    {
+      "id": "premium-pro",
+      "name": "The Premium Pro",
+      "subtitle": "The Apex Predator of Business",
+      "price": 5000,
+      "tagline": "For the visionary entrepreneur who plays to win, and win big. This is not for the faint of heart.",
+      "description": "The Premium Pro is the embodiment of overwhelming financial power. It is the fusion of a flawless credit profile with the velocity of a strategic funding assault. This package is for those who don't just want to compete, but to dominate.",
+      "transformation": "From Contender to Champion",
+      "fundingPotential": 100000,
+      "scoreIncrease": "200-250 points",
+      "timeframe": "24-48 hours",
+      "includes": "Everything in The Professional, plus:",
+      "features": [
+        {
+          "title": "The Titanium File",
+          "description": "We elevate your credit identity to a level of unparalleled strength and resilience. This is not just a new file; it is a financial masterpiece, engineered to withstand any scrutiny and command the highest levels of respect and credit.",
+          "icon": "titanium",
+          "impact": "Unbreakable Credit Profile"
+        },
+        {
+          "title": "The Citadel of Public Record",
+          "description": "We expand your public profile to an impregnable fortress, with over 150 submissions to verified public records. Your presence becomes not just known, but ubiquitous and undeniable.",
+          "icon": "citadel",
+          "impact": "150+ Public Records"
+        },
+        {
+          "title": "The Goliath Tradelines",
+          "description": "We arm you with an arsenal of high-impact tradelines, including two authorized user tradelines with a combined open credit of $50,000 to $75,000. This is not just about building credit; it's about creating a financial shockwave.",
+          "icon": "goliath",
+          "impact": "$50K-$75K Credit Lines"
+        },
+        {
+          "title": "The Velocity Funding Engine",
+          "description": "We install a full-fledged velocity funding engine into your business, giving you the power to access up to $30,000 in funding and beyond. We provide you with the strategies, the tools, and the support to create a self-sustaining cycle of growth and prosperity.",
+          "icon": "engine",
+          "impact": "Advanced Funding System"
+        }
+      ],
+      "premiumDeliverables": [
+        "760+ FICO Score Guarantee",
+        "15-30 Years of Credit History",
+        "High-Limit Credit Card Playbook",
+        "Business Credit PG+ Advantage",
+        "Secret to Wealth Library",
+        "Ultimate Lender Black Book (1,000+ lenders)"
+      ]
+    },
+    {
+      "id": "business-buildout",
+      "name": "The Business Build-Out",
+      "subtitle": "The Genesis of an Empire",
+      "price": 5000,
+      "tagline": "For the visionary founder who seeks not just to build a business, but to create a self-sustaining ecosystem of wealth and influence.",
+      "description": "The Business Build-Out is our magnum opus. It is the culmination of our expertise, our resources, and our unwavering commitment to the success of our clients. This is not a package; it is a partnership.",
+      "transformation": "From Blueprint to Billion-Dollar Reality",
+      "fundingPotential": 120000,
+      "scoreIncrease": "250+ points",
+      "timeframe": "7-14 days",
+      "includes": "Everything in The Premium Pro, plus:",
+      "features": [
+        {
+          "title": "The Corporate Genesis",
+          "description": "We handle every single aspect of your business's formation, from expedited LLC or corporation filing to the creation of all necessary legal documents. Your business will be born with a silver spoon in its mouth, perfectly structured for growth and asset protection.",
+          "icon": "genesis",
+          "impact": "Complete Business Formation"
+        },
+        {
+          "title": "The Financial Fortress",
+          "description": "We construct an impenetrable fortress of financial credibility around your business. We secure your DUNS number, we establish your business bank accounts, and we build a portfolio of tier 1 and tier 2 trade accounts.",
+          "icon": "financial-fortress",
+          "impact": "Business Credit Empire"
+        },
+        {
+          "title": "The Digital Dynasty",
+          "description": "We build you a digital empire that will dominate your market. A stunning, 12-page custom website, a powerful SEO strategy with 4,500 backlinks, a professionally managed social media presence, and a press release distributed to over 420 premium news outlets.",
+          "icon": "digital-dynasty",
+          "impact": "Complete Digital Presence"
+        },
+        {
+          "title": "The Perpetual Funding Engine",
+          "description": "We install our most advanced velocity funding engine into your business, giving you the power to access up to $120,000 in projected income loans and other funding instruments.",
+          "icon": "perpetual-engine",
+          "impact": "Up to $120K Funding"
+        }
+      ],
+      "premiumDeliverables": [
+        "Complete Business Build-Out (45 tasks)",
+        "All Startup Costs Covered",
+        "Secondary Personal Guarantor (750+ score, $150K credit)",
+        "0% Interest Cash Loan Playbook",
+        "Government Grant Goldmine",
+        "Real Estate Investment Roadmap",
+        "Ultimate Business Intelligence Library"
+      ]
+    },
+    {
+      "id": "rental-legacy",
+      "name": "The Rental Legacy",
+      "subtitle": "Your Untapped Goldmine",
+      "price": "TBD",
+      "tagline": "For the savvy real estate investor who understands that their rental history is a hidden asset, waiting to be monetized.",
+      "description": "The Rental Legacy is a revolutionary new offering from Atom Aura LLC. We have discovered a way to transform your years of on-time rent payments into a powerful primary tradeline, boosting your credit score and unlocking a new dimension of financial power.",
+      "transformation": "Your Rent, Reimagined",
+      "fundingPotential": 50000,
+      "scoreIncrease": "150-200 points",
+      "timeframe": "5-7 days",
+      "features": [
+        {
+          "title": "The Alchemical Transformation",
+          "description": "We take your 5-8 years of positive rental history and, through our proprietary process, we transform it into a powerful primary tradeline. This is not a trick; it is a revolution in credit building.",
+          "icon": "alchemy",
+          "impact": "Rental History Conversion"
+        },
+        {
+          "title": "The Credit Score Catapult",
+          "description": "The addition of this powerful primary tradeline to your credit report will have a dramatic and immediate impact on your FICO score. We are not talking about a few points; we are talking about a quantum leap into the upper echelons of creditworthiness.",
+          "icon": "catapult",
+          "impact": "Dramatic Score Increase"
+        },
+        {
+          "title": "The Unlocking of New Worlds",
+          "description": "With your new, enhanced credit score, you will have access to a world of financial opportunities that were previously closed to you. Lower interest rates, higher credit limits, and a newfound sense of financial freedom.",
+          "icon": "unlock",
+          "impact": "Enhanced Financial Access"
+        }
+      ],
+      "deliverables": [
+        "5-8 Year Primary Tradeline",
+        "Dramatic Credit Score Increase",
+        "Newfound Financial Power"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Marcus Chen",
+      "title": "Real Estate Developer",
+      "quote": "Atom Aura didn't just improve my credit - they transformed my entire financial landscape. Within 30 days, I secured $150K in funding.",
+      "score": "850 FICO",
+      "funding": "$150,000"
+    },
+    {
+      "name": "Sarah Williams",
+      "title": "Tech Entrepreneur", 
+      "quote": "The Business Build-Out package is pure genius. They built my entire business infrastructure while I focused on innovation.",
+      "score": "780 FICO",
+      "funding": "$200,000"
+    },
+    {
+      "name": "Dr. James Rodriguez",
+      "title": "Medical Practice Owner",
+      "quote": "Professional, discrete, and incredibly effective. My practice expansion was funded within 45 days of completing their program.",
+      "score": "820 FICO",
+      "funding": "$300,000"
+    }
+  ]
+}
